@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+
+# Block admin panel from indexing
+Disallow: /owner/
+Disallow: /owner
+
+# Sitemap location
+Sitemap: https://naturalskardu.com/sitemap.xml
